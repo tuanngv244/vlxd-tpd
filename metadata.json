@@ -1,0 +1,6 @@
+{
+  "name": "Tuan Phuong Dao - Vat Lieu Xay Dung",
+  "description": "Website gioi thieu doanh nghiep va san pham vat lieu xay dung",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
